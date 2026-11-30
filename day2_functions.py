@@ -1,10 +1,10 @@
 def two_sum(nums: list[int], target: int) -> list[int]:
-    s_num: dict[int, int] = {}
+    store: dict[int, int] = {}
     for i, x in enumerate(nums):
         need = target - x
-        if need in s_num:
-            return [s_num[need], i]
-        s_num[x] = i
+        if need in store:
+            return [store[need], i]
+        store[x] = i
     return []
 
 def add_all(*numbers: int) -> int:
