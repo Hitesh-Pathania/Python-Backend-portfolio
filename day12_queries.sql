@@ -69,4 +69,4 @@ limit 3;
 
 select * from orders
 where order_date >= '2026-11-22'
-order by order_date desc;
+order by order_date;
