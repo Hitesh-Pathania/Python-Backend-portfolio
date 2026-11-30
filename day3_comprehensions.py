@@ -52,11 +52,11 @@ print(f"Count above average: {len(above)}")
 
 
 def contains_duplicate(nums: list[int]) -> bool:
-    seen: set[int] = set()
+    s_num: set[int] = set()
     for x in nums:
-        if x in seen:
+        if x in s_num:
             return True
-        seen.add(x)
+        s_num.add(x)
     return False
 
 
