@@ -78,7 +78,7 @@ values (
     '2026-12-07', 
     'pending')""")
 
-#con.commit()
+con.commit()
 
 cur.execute("""
     select c.customer_name, count(o.order_int) from customers c
