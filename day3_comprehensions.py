@@ -56,7 +56,7 @@ def contains_duplicate(nums: list[int]) -> bool:
     for x in nums:
         if x in store:
             return True
-        store(x)
+        store.add(x)
     return False
 
 
